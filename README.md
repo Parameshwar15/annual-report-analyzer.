@@ -4,7 +4,7 @@ Upload an Indian annual report PDF and get the main financial numbers in ₹ cro
 
 I built this because pulling the same ten numbers out of forty annual reports by hand is slow, and it's easy to pick the wrong line. The app does the first pass so you can spend your time on the parts that need judgment.
 
-**Live app:** (https://annual-report-analyzer-15.streamlit.app/)*
+**Live app:** (https://annual-report-analyzer-ai.streamlit.app)*
 
 ---
 
