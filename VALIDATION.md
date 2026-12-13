@@ -1,3 +1,4 @@
+[report_comparison.csv](https://github.com/user-attachments/files/36296706/report_comparison.csv)
 # Validation log
 
 This file compares the figures produced by the Annual Report Analyzer with the figures printed in each annual report. The app's output was exported to `report_comparison.csv` (all figures for each company) and `2026-12-13T23-01_export.csv` (basis and coverage). Each figure below was checked against the printed page shown. Derived ratios were recalculated by hand from the printed figures.
@@ -128,7 +129,7 @@ Checks on the derived figures:
 
 1. **HUL EPS label (fix needed).** The app shows continuing-operations EPS (₹45.25) under the heading "Basic EPS". The report also prints total EPS of ₹64.01 including discontinued operations. The label should say "Basic EPS, continuing operations", and the total should also be shown.
 2. **Tata Sons gross margin (fix needed).** The derived gross margin of 68.71% excludes employee and other operating costs. It should be marked "not comparable" for companies whose cost structure differs, or removed for financial and holding companies.
-3. **Current ratio for Tata Sons.** Blank, as expected. Financial companies don't report current assets and liabilities. The app should show "not applicable" rather than a blank.
+3. **Current ratio for Tata Sons.** Blank, as e[2026-12-13T23-01_export.csv](https://github.com/user-attachments/files/36296708/2026-12-13T23-01_export.csv)xpected. Financial companies don't report current assets and liabilities. The app should show "not applicable" rather than a blank.
 4. **HUL gross margin not independently checked.** The app's 50.17% comes from the derived formula. Its inputs should be matched to the P&L before it is relied on.
 5. **Reliance ROE display.** The export holds 8.935 (rounded to 4 decimals) and the app displays 8.93%. The correct two-decimal figure is 8.93%.
 
