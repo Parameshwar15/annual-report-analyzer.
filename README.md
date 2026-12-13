@@ -217,7 +217,3 @@ The results are in `VALIDATION.md`. For each report I compared the app's figures
 - Label the EPS figure clearly when a company reports both continuing and total EPS.
 - Mark gross margin as "not comparable" for companies whose cost structure differs.
 - Show "not applicable" instead of a blank for ratios that don't apply to a company.
-
-## License
-
-Add your preferred license here, for example MIT.
