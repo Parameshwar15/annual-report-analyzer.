@@ -1,0 +1,5 @@
+streamlit>=1.36
+pdfplumber>=0.11
+pandas>=2.0
+plotly>=5.18
+openai>=1.30
